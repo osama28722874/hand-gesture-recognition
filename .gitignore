@@ -1,0 +1,10 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+# helper / backup files (do not upload)
+data/landmarks_mixed_backup.csv
+data/synthetic_landmarks.csv
+notebooks/*.ipynb.bak
