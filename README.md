@@ -39,8 +39,8 @@ data/
 ## Run locally
 Use **Python 3.12** (MediaPipe 0.10.21 does not support Python 3.13).
 ```bash
-git clone <your-repo-url>
-cd <repo-folder>
+git clone https://github.com/osama28722874/hand-gesture-recognition.git
+cd hand-gesture-recognition
 py -3.12 -m venv .venv
 .venv\Scripts\activate            # Mac/Linux: source .venv/bin/activate
 pip install -r requirements.txt
